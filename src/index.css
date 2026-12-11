@@ -1,0 +1,180 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --color-sky-primary: #0284C7;
+  --color-sky-bright: #38BDF8;
+  --color-sky-soft: #BAE6FD;
+  --color-sky-ice: #F0F9FF;
+  --color-ocean-deep: #0C4A6E;
+  --color-cyan-accent: #06B6D4;
+  --color-indigo-accent: #2563EB;
+  --color-ink-dark: #0F172A;
+  --color-ink-muted: #334155;
+}
+
+@layer base {
+  html {
+    font-family: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: #F0F8FF;
+    color: #0F172A;
+    transition: background-color 0.25s ease, color 0.25s ease;
+  }
+
+  .dark body {
+    background-color: #071324;
+    color: #F8FAFC;
+  }
+}
+
+/* Subtle architectural dot grid for modern SaaS depth */
+.bg-sky-grid {
+  background-image: radial-gradient(rgba(2, 132, 199, 0.14) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+.dark .bg-sky-grid {
+  background-image: radial-gradient(rgba(56, 189, 248, 0.12) 1px, transparent 1px);
+}
+
+/* Crisp Luminous Glassmorphism Cards */
+.glass-card {
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1.5px solid #BAE6FD;
+  box-shadow:
+    0 12px 32px -12px rgba(2, 132, 199, 0.14),
+    0 4px 12px -4px rgba(15, 23, 42, 0.05);
+}
+
+.dark .glass-card {
+  background: rgba(14, 30, 56, 0.88);
+  border: 1.5px solid #1E3F6B;
+  box-shadow: 0 14px 34px -12px rgba(0, 0, 0, 0.55);
+}
+
+/* Luminous Sky-Ocean Gradient (High Contrast with White Text) */
+.sky-gradient {
+  background: linear-gradient(135deg, #0284C7 0%, #0EA5E9 52%, #06B6D4 100%);
+}
+
+.ocean-gradient {
+  background: linear-gradient(135deg, #0369A1 0%, #0284C7 50%, #2563EB 100%);
+}
+
+/* React Bits: Animated Sky Aurora */
+@keyframes auroraShift {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.animate-aurora {
+  background-size: 220% 220%;
+  animation: auroraShift 11s ease infinite;
+}
+
+/* React Bits: Shiny Sky-Ocean Text */
+@keyframes shine {
+  0% {
+    background-position: 200% center;
+  }
+  100% {
+    background-position: -200% center;
+  }
+}
+
+.shiny-text {
+  background-image: linear-gradient(
+    110deg,
+    #0369A1 0%,
+    #0284C7 32%,
+    #06B6D4 50%,
+    #2563EB 68%,
+    #0369A1 100%
+  );
+  background-size: 240% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: shine 4.2s linear infinite;
+}
+
+.dark .shiny-text {
+  background-image: linear-gradient(
+    110deg,
+    #7DD3FC 0%,
+    #38BDF8 35%,
+    #FFFFFF 50%,
+    #22D3EE 65%,
+    #7DD3FC 100%
+  );
+}
+
+/* Floating Luminous Sky Orbs */
+@keyframes floatOrb {
+  0%, 100% {
+    transform: translateY(0px) translateX(0px) scale(1);
+    opacity: 0.55;
+  }
+  50% {
+    transform: translateY(-18px) translateX(12px) scale(1.08);
+    opacity: 0.85;
+  }
+}
+
+.animate-float-slow {
+  animation: floatOrb 7s ease-in-out infinite;
+}
+
+.animate-float-delayed {
+  animation: floatOrb 9s ease-in-out 2s infinite;
+}
+
+/* Custom subtle sky scrollbars */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(2, 132, 199, 0.35);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(2, 132, 199, 0.6);
+}
+
+/* Print optimization */
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #FFFFFF !important;
+    color: #0F172A !important;
+  }
+  .print-card {
+    break-inside: avoid;
+    box-shadow: none !important;
+    border: 1px solid #CBD5E1 !important;
+  }
+}
