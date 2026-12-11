@@ -53,12 +53,18 @@ export default function RespondentHome() {
             </div>
 
             <div className="space-y-2.5">
-              <h1 className="text-3xl font-extrabold leading-[1.15] tracking-tight text-[#0F172A] sm:text-4xl lg:text-[2.65rem] dark:text-white">
-                <BlurText text="Halo, Selamat Datang!" delay={55} />
+              <h1 className="text-2xl font-extrabold leading-[1.15] tracking-tight text-[#0F172A] sm:text-4xl lg:text-[2.5rem] dark:text-white">
+                <BlurText text="Halo Mas Aris & Mba Novi!" delay={55} />
               </h1>
-              <p className="max-w-xl text-sm font-medium leading-relaxed text-[#334155] sm:text-base dark:text-[#CBD5E1]">
-                Ceritakan kebiasaan sehari-hari di Toko Malik lewat pertanyaan singkat di bawah ini.
-                Semua jawaban langsung tersimpan otomatis sehingga bisa diisi santai kapan saja.
+              <p className="max-w-xl text-sm font-medium leading-relaxed text-[#334155] sm:text-[15px] dark:text-[#CBD5E1]">
+                Minta tolong bantuannya banget ya Mas/Mba buat jawab pertanyaan-pertanyaan di bawah
+                ini untuk bahan Tugas Akhir aku. Kalau berkenan, boleh dijawab{' '}
+                <strong className="font-extrabold text-[#0369A1] dark:text-[#7DD3FC]">
+                  serinci mungkin
+                </strong>{' '}
+                sesuai kebiasaan sehari-hari di Toko Malik — makin detail ceritanya makin ngebantu
+                banget buat aku! Jawabannya langsung kesimpan otomatis kok, jadi bisa diisi santai
+                dan dicicil kapan aja.
               </p>
             </div>
 
@@ -165,10 +171,10 @@ export default function RespondentHome() {
             </div>
             <div>
               <h2 className="text-base font-extrabold text-[#0F172A] sm:text-lg dark:text-white">
-                Panduan Singkat Cara Menjawab
+                Tips Singkat Sebelum Menjawab
               </h2>
               <p className="text-xs font-medium text-[#475569] dark:text-[#CBD5E1]">
-                Tidak ada jawaban benar atau salah — cukup ceritakan kebiasaan di Toko Malik.
+                Santai aja pakai bahasa sehari-hari ya Mas/Mba, yang penting diceritain serinci mungkin.
               </p>
             </div>
           </div>
@@ -180,30 +186,30 @@ export default function RespondentHome() {
         <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-4">
           {[
             {
-              step: '1. Pilih atau Ketik',
-              title: 'Pakai Bahasa Sehari-hari',
-              desc: 'Klik kotak pilihan yang cocok (Ya/Tidak/Opsi) atau tulis singkat seperti sedang ngobrol biasa.',
+              step: '1. Jawab Serinci Mungkin',
+              title: 'Ceritain Detailnya Ya',
+              desc: 'Pilih opsi yang pas, lalu boleh banget tambahin cerita lengkapnya (contoh barang, alur biasa di toko, atau kendalanya).',
               icon: MousePointerClick,
               grad: 'from-[#0284C7] to-[#38BDF8]',
             },
             {
-              step: '2. Pertanyaan Lanjutan',
-              title: 'Isi Sebisanya / Lewati',
-              desc: 'Jika muncul pertanyaan tambahan di bawah jawaban, isi sebisanya atau tekan "Tidak tahu" / "Lewati".',
+              step: '2. Pertanyaan Tambahan',
+              title: 'Bantu Isi Juga Ya',
+              desc: 'Kalau setelah pilih jawaban muncul pertanyaan lanjutan di bawahnya, tolong diisi juga ya biar infonya makin lengkap.',
               icon: GitBranch,
               grad: 'from-[#0891B2] to-[#22D3EE]',
             },
             {
-              step: '3. Klik Simpan & Lanjut',
-              title: 'Tersimpan Otomatis',
-              desc: 'Setiap jawaban langsung tersimpan aman meski HP ditutup — tidak harus selesai sekaligus.',
+              step: '3. Nggak Harus Sekaligus',
+              title: 'Otomatis Kesimpan',
+              desc: 'Capek atau lagi ramai pembeli? Tutup aja dulu, jawabannya langsung kesimpan otomatis dan bisa dilanjut nanti.',
               icon: ShieldCheck,
               grad: 'from-[#0D9488] to-[#2DD4BF]',
             },
             {
-              step: '4. Selesai',
-              title: 'Terkirim ke Peneliti',
-              desc: 'Jawaban otomatis masuk ke peneliti secara real-time tanpa perlu mengunduh atau kirim file.',
+              step: '4. Beres Deh!',
+              title: 'Langsung Masuk ke Aku',
+              desc: 'Jawabannya otomatis langsung masuk ke aku, nggak perlu kirim file apa-apa lagi. Makasih banyak ya Mas/Mba!',
               icon: FileCheck2,
               grad: 'from-[#2563EB] to-[#60A5FA]',
             },

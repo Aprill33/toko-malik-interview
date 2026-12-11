@@ -13,26 +13,26 @@ import {
 const TIPS = [
   {
     icon: MousePointerClick,
-    title: '1. Pilih Jawaban yang Paling Sesuai',
-    desc: 'Jika ada kotak pilihan (seperti Ya / Tidak atau beberapa opsi), cukup klik salah satu yang paling sesuai dengan kebiasaan di Toko Malik.',
+    title: '1. Klik Pilihan & Tambahin Detailnya Ya',
+    desc: 'Kalau ada pilihan (Ya / Tidak / opsi lain), klik aja yang paling sesuai sama kondisi di Toko Malik — terus kalau ada cerita tambahan boleh banget ditulis di bawahnya biar makin jelas.',
     grad: 'from-[#0284C7] to-[#38BDF8]',
   },
   {
     icon: MessageSquareText,
-    title: '2. Tulis Pakai Bahasa Sehari-hari',
-    desc: 'Tidak perlu bahasa formal atau panjang. Cukup ceritakan singkat saja seperti sedang ngobrol biasa (misalnya: "Biasanya ngulak 2 kali seminggu ke pasar grosir").',
+    title: '2. Santai Aja, Makin Rinci Makin Bagus!',
+    desc: 'Nggak perlu bahasa baku kok, tulis aja kayak lagi cerita biasa. Minta tolong banget dijawab serinci mungkin ya Mas/Mba (misal contoh barang, jumlah, atau kendala yang sering kejadian) soalnya ngebantu banget buat TA aku.',
     grad: 'from-[#0891B2] to-[#22D3EE]',
   },
   {
     icon: GitBranch,
-    title: '3. Jika Muncul Pertanyaan Tambahan',
-    desc: 'Setelah memilih jawaban, kadang muncul 1–3 pertanyaan lanjutan di bawahnya. Silakan diisi sebisanya — jika bingung atau tidak tahu, cukup tekan tombol "Tidak tahu" atau "Lewati".',
+    title: '3. Bantu Isi Pertanyaan Tambahannya Juga',
+    desc: 'Habis klik pilihan, kadang muncul 1–3 pertanyaan lanjutan di bawahnya. Tolong bantu dijawab juga ya — tapi kalau beneran kurang tahu, tinggal klik "Tidak tahu" atau "Lewati".',
     grad: 'from-[#2563EB] to-[#60A5FA]',
   },
   {
     icon: Clock,
-    title: '4. Boleh Dijeda & Lanjut Besok',
-    desc: 'Tidak harus selesai sekaligus dalam 1 hari. Setiap ketikan langsung tersimpan otomatis, jadi bisa ditutup kapan saja dan dilanjutkan lagi nanti.',
+    title: '4. Boleh Dicicil & Lanjut Besok',
+    desc: 'Kalau toko lagi ramai atau lagi capek, tutup aja dulu halamannya. Semua yang udah diketik langsung kesimpan otomatis kok, nanti tinggal lanjut lagi kapan aja.',
     grad: 'from-[#0D9488] to-[#2DD4BF]',
   },
 ];
@@ -69,7 +69,7 @@ export default function RespondentGuideModal({ open, onClose }) {
                     Panduan Cara Menjawab
                   </h3>
                   <p className="text-xs font-medium text-[#475569] dark:text-[#CBD5E1]">
-                    Santai saja — tidak ada jawaban benar atau salah
+                    Santai aja pakai bahasa sehari-hari, makin rinci makin ngebantu banget!
                   </p>
                 </div>
               </div>

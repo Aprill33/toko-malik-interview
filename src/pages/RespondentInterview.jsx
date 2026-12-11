@@ -344,8 +344,8 @@ export default function RespondentInterview() {
                       className="text-sm font-extrabold text-[#1E293B] dark:text-[#E2E8F0]"
                     >
                       {hasOptions
-                        ? 'Ceritakan tambahan penjelasannya (jika ada):'
-                        : 'Tulis jawaban Anda di sini:'}
+                        ? 'Boleh tambahin penjelasan rincinya di sini ya Mas/Mba:'
+                        : 'Tolong ceritain jawaban rincinya di sini ya Mas/Mba:'}
                     </label>
                     {answer.trim().length > 0 && (
                       <span className="text-xs font-bold text-[#0284C7] dark:text-[#38BDF8]">
@@ -359,7 +359,7 @@ export default function RespondentInterview() {
                     rows={4}
                     value={answer}
                     onChange={handleAnswerChange}
-                    placeholder="Ketik jawaban dengan bahasa sehari-hari..."
+                    placeholder="Tulis santai aja pakai bahasa sehari-hari — makin rinci ceritanya makin ngebantu banget buat bahan TA aku..."
                     className="w-full resize-y rounded-2xl border-2 border-[#BAE6FD] bg-[#FAFDFF] p-4 text-base font-medium leading-relaxed text-[#0F172A] placeholder-[#64748B] outline-none transition-all focus:border-[#0284C7] focus:bg-white focus:ring-4 focus:ring-[#38BDF8]/20 dark:border-[#1E4270] dark:bg-[#0B1B33] dark:text-white dark:placeholder-[#94A3B8] dark:focus:border-[#38BDF8]"
                   />
                 </div>
